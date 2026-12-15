@@ -40,10 +40,13 @@ section{padding:90px 0 10px}
 h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(3rem,11vw,7rem);line-height:.9;margin:0 0 28px}
 p.lead{max-width:640px;color:var(--mut);font-size:1.1rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
-.card{background:rgba(0,0,0,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card{background:rgba(0,0,0,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column}
 .card b{font-family:var(--disp);font-weight:400;font-size:5rem;line-height:.9;display:block}
 .card span{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
-.card p{margin:10px 0 0;color:var(--mut);font-size:.95rem}.card strong{display:block;color:var(--fg);font-size:1.25rem;margin-bottom:2px}.card em{font-style:normal;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;display:block;margin-bottom:6px}
+.card p{margin:10px 0 16px;color:var(--mut);font-size:.95rem}.card strong{display:block;color:var(--fg);font-size:1.25rem;margin-bottom:2px}.card em{font-style:normal;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;display:block;margin-bottom:6px}
+.lp{width:34px;height:34px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block;margin-bottom:10px}.card b{font-size:3.6rem}
+.pr{display:flex;flex-direction:column-reverse;gap:6px;border-top:1px solid var(--line);margin-top:auto;padding-top:14px}.pr i{display:block;font-style:normal;font-weight:600;text-transform:uppercase;font-size:.75rem;letter-spacing:.1em;color:var(--mut)}.pr u{display:block;text-decoration:none;font-family:var(--disp);font-size:2.6rem;line-height:1;color:var(--fg)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}.steps div{border-top:2px solid #fff;padding-top:14px}.steps b{font-family:var(--disp);font-weight:400;font-size:4rem;line-height:1;color:var(--accent)}.steps h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:1.7rem;margin:4px 0 6px}.steps p{margin:0;color:var(--mut)}
 .stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:26px}
 .stats div{font-family:var(--disp);font-size:clamp(2.6rem,8vw,5rem);line-height:1}
 .stats small{display:block;font:600 .75rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:6px}
@@ -56,7 +59,7 @@ footer{margin-top:90px;padding:30px 22px 40px;text-align:center;color:var(--mut)
 footer b{color:#fff;font-family:var(--disp);font-weight:400;font-size:1.3rem;letter-spacing:.05em;display:block}
 </style></head><body>
 <div class="bg"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M-5,62 C20,45 30,75 50,58 C70,40 70,20 95,30 L105,30" fill="none" stroke="#9db3bd" stroke-width="5" stroke-linecap="round"/><path d="M-5,62 C20,45 30,75 50,58 C70,40 70,20 95,30" fill="none" stroke="#c8d6db" stroke-width="1.2" opacity=".6"/></svg></div>
-<nav><span>Loop Trail</span><div><a href="#formats">Formats</a><a href="#parcours">Parcours</a><a href="#infos">Infos</a></div></nav>
+<nav><span>Loop Trail</span><div><a href="#concept">Concept</a><a href="#formats">Formats</a><a href="#parcours">Parcours</a><a href="#infos">Infos</a></div></nav>
 <main class="wrap">
 <div class="top"><div>Scout(e)s de<br>Plainevaux</div><div class="r"><svg class="wave" viewBox="0 0 260 24"><path d="M2,14 C20,-2 40,-2 60,12 S100,26 130,12 S180,-2 200,12 S240,22 258,6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>4122 Neupré<br>Rue du Centre 50</div></div>
 <div class="hero"><svg viewBox="0 0 100 108" role="img" aria-label="LOOP TRAIL avec le tracé du parcours">
@@ -66,18 +69,28 @@ footer b{color:#fff;font-family:var(--disp);font-weight:400;font-size:1.3rem;let
 <div class="meta"><span>À partir de 08:00</span><span>18 avril 2027</span></div>
 <div class="cd" id="cd"></div>
 
+<section id="concept"><h2>Le concept</h2>
+<p class="lead">Le LOOP Trail est une course d'endurance en boucle : une même boucle de 7,62 km, à refaire toutes les heures. Ton objectif : la finir en moins d'une heure, encore et encore.</p>
+<div class="steps">
+<div><b>1</b><h3>Un départ toutes les heures</h3><p>À chaque heure, une nouvelle boucle démarre. Le but : finir le tour en moins d'une heure.</p></div>
+<div><b>2</b><h3>Dans l'heure, tu continues</h3><p>Ceux qui terminent dans l'heure redémarrent tous ensemble à l'heure suivante pour un tour de plus, et ainsi de suite.</p></div>
+<div><b>3</b><h3>Sinon, tu quittes la course</h3><p>Les autres sont contraints de quitter la course. Ils peuvent encourager les derniers coureurs, profiter du bar et de l'ambiance !</p></div>
+<div><b>4</b><h3>Le dernier tour décide</h3><p>Lors du tout dernier tour de chaque course, le vainqueur est celui ou celle qui le boucle le plus rapidement.</p></div>
+</div></section>
+
 <section id="formats"><h2>4 formats</h2>
 <p class="lead">Une course d'endurance en boucle à Neupré-Plainevaux. Choisis ta durée, enchaîne les tours, et vois jusqu'où tu peux aller.</p>
 <div class="grid">
-<div class="card"><b>3H</b><span>Pour s'y mettre</span><p><strong>Départ 16h</strong>Pour se lancer sans trop de pression.</p></div>
-<div class="card"><b>6H</b><span>Pour durer</span><p><strong>Départ 12h</strong>Une demi-journée à gérer son rythme.</p></div>
-<div class="card"><b>9H</b><span>Pour s'accrocher</span><p><strong>Départ 8h</strong>Là où la tête compte autant que les jambes.</p></div>
-<div class="card"><b>12H</b><span>Pour les costauds</span><p><strong>Départ 8h</strong>Le grand format : la journée entière en boucle.</p></div>
-<div class="card"><em>Nouveau</em><b>7KM</b><span>Loop découverte</span><p><strong>Départ entre 8h et 15h</strong>Une seule boucle, à ton rythme.</p></div>
-</div></section>
+<div class="card"><svg class="lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><b>LOOP 3</b><span>3 heures · Pour s'y mettre</span><p><strong>Départ 16h</strong>Pour se lancer sans trop de pression.</p><div class="pr"><i>De 7 à 21 km</i><u>16 €</u></div></div>
+<div class="card"><svg class="lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><b>LOOP 6</b><span>6 heures · Pour durer</span><p><strong>Départ 12h</strong>Une demi-journée à gérer son rythme.</p><div class="pr"><i>Jusqu'à 46 km</i><u>27 €</u></div></div>
+<div class="card"><svg class="lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><b>LOOP 9</b><span>9 heures · Pour s'accrocher</span><p><strong>Départ 8h</strong>Là où la tête compte autant que les jambes.</p><div class="pr"><i>Jusqu'à 69 km</i><u>32 €</u></div></div>
+<div class="card"><svg class="lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><b>LOOP 12</b><span>12 heures · Pour les costauds</span><p><strong>Départ 8h</strong>Le grand format : la journée entière en boucle.</p><div class="pr"><i>Jusqu'à 92 km</i><u>40 €</u></div></div>
+<div class="card"><em>Nouveau</em><svg class="lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg><b>7KM</b><span>Loop découverte</span><p><strong>Départ entre 8h et 15h</strong>Une seule boucle, à ton rythme.</p><div class="pr"><i>7 km</i><u>5 €</u></div></div>
+</div>
+<p class="lead" style="margin-top:22px">Les dossards sont distribués le jour de la course. Pense à venir assez en avance 😉</p></section>
 
 <section id="parcours"><h2>La boucle</h2>
-<p class="lead">Une boucle à répéter autant de fois que possible : sentiers, descente vers Houte-si-Plou et remontée par les bois de Plainevaux.</p>
+<p class="lead">Une boucle à boucler en moins d'une heure, puis à refaire chaque heure : sentiers, descente vers Houte-si-Plou et remontée par les bois de Plainevaux.</p>
 <div class="stats"><div>7,62 km<small>par boucle</small></div><div>170 m<small>de dénivelé positif</small></div></div></section>
 
 <section id="infos"><h2>Infos</h2>
